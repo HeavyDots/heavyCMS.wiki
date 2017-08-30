@@ -53,3 +53,15 @@ Create empty db and set credentials in `common/config/main-local.php`
 ```
 yii migrate
 ```
+
+## Create vhosts
+
+TBD
+
+## Configure urls for front and back
+
+In file `common/config/params-local.php`
+
+## Create admin user
+
+Go to http://www.heavycms.local/signup and register admin user
