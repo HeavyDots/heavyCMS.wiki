@@ -37,3 +37,11 @@ php composer.phar global require "fxp/composer-asset-plugin:^1.2.0"
 
 `chmod +x init`
 `./init`
+
+## Database
+
+Create empty db and set credentials in `common/config/main-local.php`
+
+### Run database migrations
+
+TBD
