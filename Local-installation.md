@@ -35,8 +35,12 @@ php composer.phar global require "fxp/composer-asset-plugin:^1.2.0"
 
 ## Init app
 
-`chmod +x init`
-`./init`
+```
+chmod +x init
+./init
+```
+
+Or simply `init` on Windows.
 
 ## Database
 
