@@ -56,7 +56,21 @@ yii migrate
 
 ## Create vhosts
 
-TBD
+### Create Apache Vhosts
+
+```
+<VirtualHost *:80>
+   ServerName www.heavycms.local
+   DocumentRoot "C:\Projects\heavyCMS\frontend\web"
+</VirtualHost>
+
+<VirtualHost *:80>
+   ServerName admin.heavycms.local
+   DocumentRoot "C:\Projects\heavyCMS\backend\web"
+</VirtualHost>
+```
+
+Now restart Apache.
 
 ## Configure urls for front and back
 
