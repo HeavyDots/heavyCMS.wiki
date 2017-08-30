@@ -72,6 +72,15 @@ yii migrate
 
 Now restart Apache.
 
+### Hosts file
+
+Open Notepad with Admin rights on Windows and edit the file `C:\Windows\System32\drivers\etc\hosts`.
+
+```
+127.0.0.1	www.heavycms.local
+127.0.0.1	admin.heavycms.local
+```
+
 ## Configure urls for front and back
 
 In file `common/config/params-local.php`
