@@ -4,7 +4,7 @@ TBD
 
 ## Install composer
 
-Tip: First check your php version because you should use 5.6 binary.
+Tip: First check your php version because you should use 5.6 binary. If you have different versions of PHP installed, please use full path. Example: `/opt/plesk/php/5.6/bin/php`
 
 https://getcomposer.org/download/
 
@@ -28,3 +28,7 @@ curl -sS https://getcomposer.org/installer | php
 ```
 php composer.phar global require "fxp/composer-asset-plugin:^1.2.0"
 ```
+
+## Install vendors
+
+`php composer.phar install`
