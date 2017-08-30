@@ -25,4 +25,6 @@ curl -sS https://getcomposer.org/installer | php
 
 ## Install composer plugin
 
+```
 php composer.phar global require "fxp/composer-asset-plugin:^1.2.0"
+```
