@@ -1,6 +1,8 @@
+This displays steps to install HeavyCMS locally, for local development of the CMS.
+
 ## Clone repo
 
-TBD
+Clone from https://github.com/HeavyDots/heavyCMS
 
 ## Install composer
 
@@ -48,4 +50,6 @@ Create empty db and set credentials in `common/config/main-local.php`
 
 ### Run database migrations
 
-TBD
+```
+yii migrate
+```
