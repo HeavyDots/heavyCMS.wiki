@@ -4,7 +4,7 @@ TBD
 
 ## Install composer
 
-Tip: First check your php version.
+Tip: First check your php version because you should use 5.6 binary.
 
 https://getcomposer.org/download/
 
