@@ -32,3 +32,8 @@ php composer.phar global require "fxp/composer-asset-plugin:^1.2.0"
 ## Install vendors
 
 `php composer.phar install`
+
+## Init app
+
+`chmod +x init`
+`./init`
